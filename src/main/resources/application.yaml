@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: jwt-app
+
+# Security
+
+# JWT configuration
+#  security:
+#    oauth2:
+#      resourceserver:
+#        jwt:
+#          public-key-location: classpath:certs/public.pem
+rsa:
+  public-key: classpath:certs/public.pem
+  private-key: classpath:certs/private.pem
+
+#  security:
+#    user:
+#      name: admin
+#      password: secret
+
+#logging:
+#  level:
+#    org:
+#      springframework:
+#        boot:
+#          autoconfigure:
+#            security: INFO

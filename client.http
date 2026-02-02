@@ -1,1 +1,9 @@
-http://localhost:8080/
+### Get Token with Dynamic Basic Auth
+POST http://localhost:8080/token
+# This syntax automatically generates the Authorization header
+Authorization: Basic admin password
+
+### Get Welcomed
+GET http://localhost:8080/
+Authorization: Bearer eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJzZWxmIiwic3ViIjoiYWRtaW4iLCJleHAiOjE3NzAwNjM2MzYsImlhdCI6MTc3MDA2MDAzNiwic2NvcGUiOiJyZWFkIEZBQ1RPUl9QQVNTV09SRCJ9.bCyvmjbTnMw5O-AqhfcNoTt2tXce_Nw4gJHWauzRikIrNZkSK3SxFpIrbk5ziQc8Drcc4E0k7jzYNUX-QH5bG8cXrNxFEcclYI9OsDLZAYOBC26irBTx3ZVyMsqlQtziVSZEiP4dN4NrcD5lOnObgXfbNSkEDv8OWFsqUOD2K0gczeQHIhMkW8f3M0uYS7uH6vh_u8ffwcKCPIcC6oqfd7tJdliH26JjOqdfQ-VX3yDfEEawh9GKWa7FiF8I7seVEvKQtKrSMmI3whuikAJXqT4Kun-SGP-KUR7QhY2I2VtYGzXJ9Fb5hxPmh0jgENkXw4rBeOJKHf3NeGyB_Ux_zg
+Accept: application/jsongit
